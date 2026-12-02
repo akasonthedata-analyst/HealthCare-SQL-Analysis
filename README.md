@@ -1,3 +1,4 @@
+<img width="1901" height="1029" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/b8db20a8-e8b4-4de2-b894-0ad7d84e3d53" />
 # 🏥 Healthcare Operations & Revenue Data Analysis (SQL & Tableau)
 
 ## 📊 Live Interactive Dashboard
