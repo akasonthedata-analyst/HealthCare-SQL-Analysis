@@ -35,4 +35,4 @@ This end-to-end data analytics project examines hospital appointment operations,
 
 ## 🚀 How to Use This Project
 1. Load `Appointment Table.csv`, `Doctor Table.csv`, and `Patient Table.csv` into your SQL database and run `Healthcare_Analysis.sql` to reproduce the analytical view and queries.
-2. Open the **[Tableau Public Dashboard](https://tableau.com)** and click on any specialty bar or appointment status to dynamically filter the metrics across the entire view.
+2. Open the **[Tableau Public Dashboard](https://public.tableau.com/app/profile/praise.nwaibe/viz/HealthCareOperationsRevenueAnalysis/HealthcareOperationsRevenueAnalysis/tableau.com)** and click on any specialty bar or appointment status to dynamically filter the metrics across the entire view.
